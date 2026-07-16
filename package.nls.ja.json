@@ -1,0 +1,14 @@
+{
+  "extension.displayName": "Pop Lang",
+  "extension.description": "Pop Lang の公式言語サポートとツール統合。",
+  "command.checkFile": "現在のファイルを検査",
+  "command.runFile": "現在のファイルを実行",
+  "command.restartServer": "言語サーバーを再起動",
+  "command.showServerOutput": "言語サーバーの出力を表示",
+  "configuration.server.enabled": "Pop ファイル用の Pop Lang 言語サーバーを起動します。",
+  "configuration.server.path": "pop-language-server のパスまたはコマンド名。空の場合は自動検出します。",
+  "configuration.server.arguments": "pop-language-server に直接渡す追加引数。",
+  "configuration.server.language": "診断に使用する言語。自動では VS Code のロケールと Pop Lang のフォールバック規則に従います。",
+  "configuration.cli.path": "pop CLI のパスまたはコマンド名。",
+  "configuration.trace.server": "Pop Lang 言語サーバーとのメッセージ交換をトレースします。"
+}

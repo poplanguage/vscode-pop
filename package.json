@@ -1,0 +1,167 @@
+{
+  "name": "pop-lang",
+  "displayName": "%extension.displayName%",
+  "description": "%extension.description%",
+  "publisher": "poplanguage",
+  "version": "0.1.0",
+  "license": "MIT",
+  "icon": "images/pop.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/poplanguage/vscode-pop.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters"
+  ],
+  "keywords": [
+    "pop",
+    "pop lang",
+    "luau",
+    "language server"
+  ],
+  "main": "./build/extension.js",
+  "l10n": "./l10n",
+  "activationEvents": [
+    "onLanguage:pop",
+    "onCommand:pop.checkFile",
+    "onCommand:pop.runFile",
+    "onCommand:pop.restartServer",
+    "onCommand:pop.showServerOutput"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "pop",
+        "aliases": [
+          "Pop Lang",
+          "Pop"
+        ],
+        "extensions": [
+          ".pop"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./images/pop-file-light.svg",
+          "dark": "./images/pop-file-dark.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "pop",
+        "scopeName": "source.pop",
+        "path": "./syntaxes/pop.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "pop",
+        "path": "./snippets/pop.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "pop.checkFile",
+        "title": "%command.checkFile%",
+        "category": "Pop"
+      },
+      {
+        "command": "pop.runFile",
+        "title": "%command.runFile%",
+        "category": "Pop"
+      },
+      {
+        "command": "pop.restartServer",
+        "title": "%command.restartServer%",
+        "category": "Pop"
+      },
+      {
+        "command": "pop.showServerOutput",
+        "title": "%command.showServerOutput%",
+        "category": "Pop"
+      }
+    ],
+    "configuration": {
+      "title": "Pop Lang",
+      "properties": {
+        "pop.server.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "%configuration.server.enabled%",
+          "scope": "window"
+        },
+        "pop.server.path": {
+          "type": "string",
+          "default": "",
+          "description": "%configuration.server.path%",
+          "scope": "machine"
+        },
+        "pop.server.arguments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "%configuration.server.arguments%",
+          "scope": "machine"
+        },
+        "pop.server.language": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "en",
+            "zh-Hans",
+            "ja",
+            "pt-BR",
+            "es"
+          ],
+          "default": "auto",
+          "description": "%configuration.server.language%",
+          "scope": "window"
+        },
+        "pop.cli.path": {
+          "type": "string",
+          "default": "pop",
+          "description": "%configuration.cli.path%",
+          "scope": "machine"
+        },
+        "pop.trace.server": {
+          "type": "string",
+          "enum": [
+            "off",
+            "messages",
+            "verbose"
+          ],
+          "default": "off",
+          "description": "%configuration.trace.server%",
+          "scope": "window"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "compile": "tsc -p . && node scripts/bundle.mjs",
+    "watch": "tsc -w -p .",
+    "check": "npm run compile && tsc -p . --noEmit",
+    "test:unit": "node --test out/test/unit/*.test.js",
+    "test:extension": "node out/test/runTest.js",
+    "test": "npm run compile && npm run test:unit && npm run test:extension",
+    "package": "npm run clean && npm run compile && node scripts/prepare-package.mjs && vsce package --out dist/pop-lang-0.1.0.vsix"
+  },
+  "dependencies": {
+    "vscode-languageclient": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/test-electron": "^2.5.2",
+    "@vscode/vsce": "^3.9.2",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0"
+  }
+}

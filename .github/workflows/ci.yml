@@ -1,0 +1,37 @@
+name: Build and test
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  extension:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/checkout@v4
+        with:
+          repository: poplanguage/pop
+          path: pop
+      - run: cargo build -p pop-language-server
+        working-directory: pop
+      - run: npm ci
+      - run: npm run check
+      - run: npm run test:unit
+      - run: xvfb-run -a npm run test:extension
+        env:
+          POP_TEST_SERVER: ${{ github.workspace }}/pop/target/debug/pop-language-server
+      - run: npm run package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pop-lang-vsix
+          path: dist/*.vsix
+          if-no-files-found: error

@@ -1,0 +1,48 @@
+{
+  "Function": {
+    "prefix": "function",
+    "body": [
+      "${1:public }function ${2:name}(${3}): ${4:Int}",
+      "    ${0}",
+      "end"
+    ],
+    "description": "Declare a Pop Lang function"
+  },
+  "Void function": {
+    "prefix": "function-void",
+    "body": [
+      "${1:public }function ${2:name}(${3})",
+      "    ${0}",
+      "end"
+    ],
+    "description": "Declare a Pop Lang function with an empty result pack"
+  },
+  "Record": {
+    "prefix": "record",
+    "body": [
+      "${1:public }record ${2:Name}",
+      "    ${3:value}: ${4:String}",
+      "end",
+      "$0"
+    ],
+    "description": "Declare a Pop Lang record"
+  },
+  "Binary entry point": {
+    "prefix": "main",
+    "body": [
+      "function main()",
+      "    ${0}",
+      "end"
+    ],
+    "description": "Declare the private binary entry point"
+  },
+  "Namespace module": {
+    "prefix": "namespace",
+    "body": [
+      "namespace ${1:Application}",
+      "",
+      "$0"
+    ],
+    "description": "Start a Pop Lang module"
+  }
+}

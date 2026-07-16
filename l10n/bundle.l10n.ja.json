@@ -1,0 +1,9 @@
+{
+  "Open Settings": "設定を開く",
+  "Pop Lang language server was not found. Build it or configure pop.server.path.": "Pop Lang 言語サーバーが見つかりません。ビルドするか pop.server.path を設定してください。",
+  "Pop Lang language server failed to start. See the Pop Lang output channel.": "Pop Lang 言語サーバーを起動できませんでした。Pop Lang 出力チャンネルを確認してください。",
+  "Open a Pop Lang file first.": "最初に Pop Lang ファイルを開いてください。",
+  "Save the Pop Lang file before running this command.": "このコマンドを実行する前に Pop Lang ファイルを保存してください。",
+  "Check current file": "現在のファイルを検査",
+  "Run current file": "現在のファイルを実行"
+}

@@ -1,0 +1,14 @@
+{
+  "extension.displayName": "Pop Lang",
+  "extension.description": "Suporte oficial à linguagem e integração de ferramentas para Pop Lang.",
+  "command.checkFile": "Verificar arquivo atual",
+  "command.runFile": "Executar arquivo atual",
+  "command.restartServer": "Reiniciar servidor de linguagem",
+  "command.showServerOutput": "Mostrar saída do servidor de linguagem",
+  "configuration.server.enabled": "Inicia o servidor de linguagem do Pop Lang para arquivos Pop.",
+  "configuration.server.path": "Caminho ou nome do comando pop-language-server. Deixe vazio para descoberta automática.",
+  "configuration.server.arguments": "Argumentos adicionais passados diretamente ao pop-language-server.",
+  "configuration.server.language": "Idioma dos diagnósticos. Automático segue o idioma do VS Code e as regras de fallback do Pop Lang.",
+  "configuration.cli.path": "Caminho ou nome do comando da CLI pop.",
+  "configuration.trace.server": "Rastreia mensagens trocadas com o servidor de linguagem do Pop Lang."
+}

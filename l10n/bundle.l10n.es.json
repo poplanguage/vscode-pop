@@ -1,0 +1,9 @@
+{
+  "Open Settings": "Abrir configuración",
+  "Pop Lang language server was not found. Build it or configure pop.server.path.": "No se encontró el servidor de lenguaje de Pop Lang. Compílelo o configure pop.server.path.",
+  "Pop Lang language server failed to start. See the Pop Lang output channel.": "No se pudo iniciar el servidor de lenguaje de Pop Lang. Consulte el canal de salida Pop Lang.",
+  "Open a Pop Lang file first.": "Abra primero un archivo Pop Lang.",
+  "Save the Pop Lang file before running this command.": "Guarde el archivo Pop Lang antes de ejecutar este comando.",
+  "Check current file": "Comprobar archivo actual",
+  "Run current file": "Ejecutar archivo actual"
+}

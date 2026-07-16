@@ -1,0 +1,14 @@
+{
+  "extension.displayName": "Pop Lang",
+  "extension.description": "Pop Lang 官方语言支持和工具集成。",
+  "command.checkFile": "检查当前文件",
+  "command.runFile": "运行当前文件",
+  "command.restartServer": "重启语言服务器",
+  "command.showServerOutput": "显示语言服务器输出",
+  "configuration.server.enabled": "为 Pop 文件启动 Pop Lang 语言服务器。",
+  "configuration.server.path": "pop-language-server 的路径或命令名。留空以自动发现。",
+  "configuration.server.arguments": "直接传递给 pop-language-server 的附加参数。",
+  "configuration.server.language": "诊断语言。自动模式遵循 VS Code 区域设置和 Pop Lang 回退规则。",
+  "configuration.cli.path": "pop CLI 的路径或命令名。",
+  "configuration.trace.server": "跟踪与 Pop Lang 语言服务器交换的消息。"
+}

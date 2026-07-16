@@ -1,0 +1,9 @@
+{
+  "Open Settings": "Open Settings",
+  "Pop Lang language server was not found. Build it or configure pop.server.path.": "Pop Lang language server was not found. Build it or configure pop.server.path.",
+  "Pop Lang language server failed to start. See the Pop Lang output channel.": "Pop Lang language server failed to start. See the Pop Lang output channel.",
+  "Open a Pop Lang file first.": "Open a Pop Lang file first.",
+  "Save the Pop Lang file before running this command.": "Save the Pop Lang file before running this command.",
+  "Check current file": "Check current file",
+  "Run current file": "Run current file"
+}

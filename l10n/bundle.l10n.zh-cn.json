@@ -1,0 +1,9 @@
+{
+  "Open Settings": "打开设置",
+  "Pop Lang language server was not found. Build it or configure pop.server.path.": "未找到 Pop Lang 语言服务器。请构建它或配置 pop.server.path。",
+  "Pop Lang language server failed to start. See the Pop Lang output channel.": "Pop Lang 语言服务器启动失败。请查看 Pop Lang 输出频道。",
+  "Open a Pop Lang file first.": "请先打开 Pop Lang 文件。",
+  "Save the Pop Lang file before running this command.": "运行此命令前请保存 Pop Lang 文件。",
+  "Check current file": "检查当前文件",
+  "Run current file": "运行当前文件"
+}
