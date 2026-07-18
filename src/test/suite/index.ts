@@ -97,6 +97,16 @@ export async function run(): Promise<void> {
   assert.ok(hintLabels?.includes('left:'), 'compiler parameter hint is available for left');
   assert.ok(hintLabels?.includes('right:'), 'compiler parameter hint is available for right');
 
+  const definitions = await vscode.commands.executeCommand<vscode.Location[]>(
+    'vscode.executeDefinitionProvider',
+    hintDocument.uri,
+    new vscode.Position(5, 12),
+  );
+  assert.equal(definitions?.length, 1, 'compiler definition navigation returns one target');
+  assert.equal(definitions[0].uri.toString(), hintDocument.uri.toString());
+  assert.deepEqual(definitions[0].range.start, new vscode.Position(1, 9));
+  assert.deepEqual(definitions[0].range.end, new vscode.Position(1, 12));
+
   const fixDocument = await vscode.workspace.openTextDocument({
     language: 'pop',
     content: 'namespace Example\nexport function value(): Int\n    return 42\nend\n',

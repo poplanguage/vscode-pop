@@ -12,13 +12,16 @@ Official Visual Studio Code integration for Pop Lang.
 - checked XML documentation hover and namespace declaration symbols;
 - compiler-produced related diagnostics and safe quick fixes;
 - parameter-name inlay hints for statically resolved direct calls;
+- compiler-resolved definition navigation for namespace-scope functions and
+  direct calls in the current same-Bubble snapshot;
 - conservative same-Bubble analysis for dependency-free Packages;
 - `Pop: Check Current File` and `Pop: Run Current File` commands using the
   installed `pop` CLI; and
 - explicit, portable tool discovery with no shell-output scraping.
 
-Completion, signature help, navigation, references, rename, formatting,
-semantic tokens, and complete Workspace/dependency analysis
+Completion, signature help, local/member and cross-Bubble navigation,
+references, rename, formatting, semantic tokens, and complete
+Workspace/dependency analysis
 will be enabled only as the corresponding Pop Lang server contracts become
 available. The extension does not emulate those features locally.
 
